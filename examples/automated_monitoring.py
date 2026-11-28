@@ -105,7 +105,7 @@ def send_alert(anomalies, results):
     print(f"\nDetected at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
     
     for anomaly in anomalies:
-        severity_emoji = {'
+        severity_emoji = {
             'high': '🔴',
             'medium': '🟡',
             'low': '🔵'
